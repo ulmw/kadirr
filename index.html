@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Kadir Quest</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Başlangıç Ekranı -->
+<div id="start">
+  <h1>Kadir.exe başlatılıyor...</h1>
+  <p>Sadece Kadir için özel deneyim</p>
+  <button onclick="startGame()">Başla</button>
+</div>
+
+<!-- Level 1 – Tanışma -->
+<div id="level1" class="hidden">
+  <h2>LEVEL 1 – İlk Karşılaşma</h2>
+  <p>Buse ile tanıştığında ne düşündün?</p>
+  <button onclick="nextLevel(1)">Bu kız biraz deli ama sevdim</button>
+  <button onclick="nextLevel(1)">Çok konuşuyor ama hoşuma gitti</button>
+  <button onclick="nextLevel(1)">Hayatımın değişeceğini bilmiyordum</button>
+  <button onclick="nextLevel(1)">Bilmiyorum ama iyi ki olmuş</button>
+</div>
+
+<!-- Level 2 – Mini Quiz -->
+<div id="level2" class="hidden">
+  <h2>LEVEL 2 – Buse’yi Tanıyor musun?</h2>
+  <p>Buse’nin safe place’i kim?</p>
+  <button onclick="nextLevel(2)">Kadir</button>
+  <button onclick="nextLevel(2)">Herkes</button>
+</div>
+
+<!-- Level 3 – Puzzle -->
+<div id="level3" class="hidden">
+  <h2>LEVEL 3 – Puzzle</h2>
+  <p>Resmi tamamla ve final mesajını aç!</p>
+  <div id="puzzle-container"></div>
+  <button id="puzzle-check" onclick="checkPuzzle()">Puzzle’ı Kontrol Et</button>
+</div>
+
+<!-- Final Level -->
+<div id="final" class="hidden">
+  <h2>FINAL LEVEL</h2>
+  <p>Buraya kadar geldiysen son mesajı hak ettin.</p>
+  <p>Hayatıma girmen gerçekten beklemediğim bir şeydi, ama iyi ki olmuş. 💌</p>
+  <p>Gerçek hediyen: Masanda seni bekliyor 🎁</p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
